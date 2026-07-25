@@ -1,0 +1,1474 @@
+{
+  "Python": {
+    "Easy": [
+      {
+        "id": "q0001",
+        "question": "Which keyword is used to define a function in Python?",
+        "options": [
+          "func",
+          "def",
+          "function",
+          "lambda"
+        ],
+        "answer_index": 1,
+        "explanation": "Functions are defined using the 'def' keyword."
+      },
+      {
+        "id": "q0002",
+        "question": "What is the output of print(type(5))?",
+        "options": [
+          "class 'int'",
+          "class 'float'",
+          "class 'str'",
+          "class 'number'"
+        ],
+        "answer_index": 0,
+        "explanation": "5 is an integer literal, so its type is int."
+      },
+      {
+        "id": "q0003",
+        "question": "Which symbol is used for comments in Python?",
+        "options": [
+          "//",
+          "#",
+          "/* */",
+          "**"
+        ],
+        "answer_index": 1,
+        "explanation": "Single-line comments start with #."
+      },
+      {
+        "id": "q0004",
+        "question": "What data type is the result of 10 / 2 in Python 3?",
+        "options": [
+          "int",
+          "float",
+          "str",
+          "bool"
+        ],
+        "answer_index": 1,
+        "explanation": "The / operator always returns a float in Python 3."
+      },
+      {
+        "id": "q0005",
+        "question": "Which of these is a mutable data type?",
+        "options": [
+          "tuple",
+          "str",
+          "list",
+          "int"
+        ],
+        "answer_index": 2,
+        "explanation": "Lists can be modified after creation, unlike tuples and strings."
+      },
+      {
+        "id": "q0006",
+        "question": "How do you start a Python block for a for-loop?",
+        "options": [
+          "for i in range(5)",
+          "for(int i=0; i != 5; i++)",
+          "for i to 5",
+          "loop i in 5"
+        ],
+        "answer_index": 0,
+        "explanation": "Python uses 'for item in iterable:' syntax."
+      },
+      {
+        "id": "q0007",
+        "question": "What does len() do?",
+        "options": [
+          "Adds elements",
+          "Returns length of an object",
+          "Deletes an object",
+          "Sorts a list"
+        ],
+        "answer_index": 1,
+        "explanation": "len() returns the number of items in an object."
+      },
+      {
+        "id": "q0008",
+        "question": "Which method adds an item to the end of a list?",
+        "options": [
+          "append()",
+          "insert()",
+          "add()",
+          "extend()"
+        ],
+        "answer_index": 0,
+        "explanation": "append() adds a single item to the end of a list."
+      },
+      {
+        "id": "q0009",
+        "question": "What is the correct file extension for Python files?",
+        "options": [
+          ".pyt",
+          ".python",
+          ".py",
+          ".pt"
+        ],
+        "answer_index": 2,
+        "explanation": "Python scripts use the .py extension."
+      },
+      {
+        "id": "q0010",
+        "question": "Which of these creates an empty dictionary?",
+        "options": [
+          "{}",
+          "[]",
+          "()",
+          "dict[]"
+        ],
+        "answer_index": 0,
+        "explanation": "Curly braces with nothing inside create an empty dict."
+      }
+    ],
+    "Medium": [
+      {
+        "id": "q0011",
+        "question": "What does the 'self' keyword represent in a class method?",
+        "options": [
+          "The class itself",
+          "The current instance of the class",
+          "A static variable",
+          "A global variable"
+        ],
+        "answer_index": 1,
+        "explanation": "'self' refers to the instance calling the method."
+      },
+      {
+        "id": "q0012",
+        "question": "Which of these is used to handle exceptions?",
+        "options": [
+          "try/except",
+          "if/else",
+          "switch/case",
+          "catch/throw"
+        ],
+        "answer_index": 0,
+        "explanation": "Python uses try/except blocks for exception handling."
+      },
+      {
+        "id": "q0013",
+        "question": "What does the following return: [x**2 for x in range(3)]?",
+        "options": [
+          "[0, 1, 2]",
+          "[0, 1, 4]",
+          "[1, 4, 9]",
+          "[0, 2, 4]"
+        ],
+        "answer_index": 1,
+        "explanation": "List comprehension squares 0, 1, 2 giving [0, 1, 4]."
+      },
+      {
+        "id": "q0014",
+        "question": "Which module is used for regular expressions in Python?",
+        "options": [
+          "regex",
+          "re",
+          "pyregex",
+          "restring"
+        ],
+        "answer_index": 1,
+        "explanation": "The built-in module is called 're'."
+      },
+      {
+        "id": "q0015",
+        "question": "What is the output of bool('False')?",
+        "options": [
+          "False",
+          "True",
+          "Error",
+          "None"
+        ],
+        "answer_index": 1,
+        "explanation": "Any non-empty string is truthy, including the string 'False'."
+      },
+      {
+        "id": "q0016",
+        "question": "What does *args allow a function to accept?",
+        "options": [
+          "A fixed number of keyword args",
+          "A variable number of positional arguments",
+          "Only one argument",
+          "A dictionary only"
+        ],
+        "answer_index": 1,
+        "explanation": "*args collects extra positional arguments into a tuple."
+      },
+      {
+        "id": "q0017",
+        "question": "Which built-in function returns an iterator of index-value pairs?",
+        "options": [
+          "zip()",
+          "enumerate()",
+          "map()",
+          "iter()"
+        ],
+        "answer_index": 1,
+        "explanation": "enumerate() yields (index, value) pairs."
+      },
+      {
+        "id": "q0018",
+        "question": "What is a lambda function?",
+        "options": [
+          "A named multi-line function",
+          "An anonymous single-expression function",
+          "A class method",
+          "A loop construct"
+        ],
+        "answer_index": 1,
+        "explanation": "Lambdas are small anonymous functions defined with the lambda keyword."
+      },
+      {
+        "id": "q0019",
+        "question": "Which statement is used to import a specific function from a module?",
+        "options": [
+          "import module.function",
+          "from module import function",
+          "include module.function",
+          "using module.function"
+        ],
+        "answer_index": 1,
+        "explanation": "The 'from module import function' syntax imports a specific name."
+      },
+      {
+        "id": "q0020",
+        "question": "What does the 'with' statement help manage?",
+        "options": [
+          "Loops",
+          "Exceptions only",
+          "Resource context (like files)",
+          "Class inheritance"
+        ],
+        "answer_index": 2,
+        "explanation": "'with' ensures proper acquisition and release of resources like files."
+      }
+    ],
+    "Hard": [
+      {
+        "id": "q0021",
+        "question": "What is the time complexity of dictionary lookup on average?",
+        "options": [
+          "O(n)",
+          "O(log n)",
+          "O(1)",
+          "O(n^2)"
+        ],
+        "answer_index": 2,
+        "explanation": "Python dicts are hash tables, giving average O(1) lookups."
+      },
+      {
+        "id": "q0022",
+        "question": "What does the GIL (Global Interpreter Lock) primarily affect?",
+        "options": [
+          "Memory allocation",
+          "True parallel execution of threads in CPython",
+          "Garbage collection speed",
+          "Import order"
+        ],
+        "answer_index": 1,
+        "explanation": "The GIL prevents multiple native threads from executing Python bytecode simultaneously in CPython."
+      },
+      {
+        "id": "q0023",
+        "question": "What will `print(0.1 + 0.2 == 0.3)` output?",
+        "options": [
+          "True",
+          "False",
+          "Error",
+          "None"
+        ],
+        "answer_index": 1,
+        "explanation": "Floating-point rounding means 0.1 + 0.2 is not exactly 0.3."
+      },
+      {
+        "id": "q0024",
+        "question": "Which decorator is used to define a static method in a class?",
+        "options": [
+          "@classmethod",
+          "@staticmethod",
+          "@property",
+          "@abstractmethod"
+        ],
+        "answer_index": 1,
+        "explanation": "@staticmethod defines a method that doesn't receive an implicit first argument."
+      },
+      {
+        "id": "q0025",
+        "question": "What does `yield` do inside a function?",
+        "options": [
+          "Ends the function immediately",
+          "Turns the function into a generator",
+          "Raises an exception",
+          "Returns multiple values as a tuple only"
+        ],
+        "answer_index": 1,
+        "explanation": "Using yield turns a function into a generator producing a sequence of values lazily."
+      },
+      {
+        "id": "q0026",
+        "question": "What is the output of `[1, 2, 3][::-1]`?",
+        "options": [
+          "[1, 2, 3]",
+          "[3, 2, 1]",
+          "[3, 1]",
+          "Error"
+        ],
+        "answer_index": 1,
+        "explanation": "Slicing with step -1 reverses the list."
+      },
+      {
+        "id": "q0027",
+        "question": "Which of the following best describes Python's MRO?",
+        "options": [
+          "Memory Resource Order",
+          "Method Resolution Order for multiple inheritance",
+          "Module Reference Object",
+          "Main Routine Order"
+        ],
+        "answer_index": 1,
+        "explanation": "MRO determines the order classes are searched when resolving methods."
+      },
+      {
+        "id": "q0028",
+        "question": "What does `functools.lru_cache` do?",
+        "options": [
+          "Clears memory",
+          "Caches function results to speed up repeated calls",
+          "Locks a function to a thread",
+          "Logs function calls"
+        ],
+        "answer_index": 1,
+        "explanation": "lru_cache memoizes function outputs based on input arguments."
+      },
+      {
+        "id": "q0029",
+        "question": "What is a metaclass in Python?",
+        "options": [
+          "A class that has no methods",
+          "A class whose instances are classes themselves",
+          "A built-in decorator",
+          "A type of exception"
+        ],
+        "answer_index": 1,
+        "explanation": "Metaclasses define the behavior of classes, since classes are instances of metaclasses."
+      },
+      {
+        "id": "q0030",
+        "question": "What does `__slots__` do in a class?",
+        "options": [
+          "Adds more attributes dynamically",
+          "Restricts instances to a fixed set of attributes, saving memory",
+          "Creates class methods",
+          "Enables multiple inheritance"
+        ],
+        "answer_index": 1,
+        "explanation": "__slots__ prevents the creation of a per-instance __dict__, saving memory."
+      }
+    ]
+  },
+  "General Knowledge": {
+    "Easy": [
+      {
+        "id": "q0031",
+        "question": "What is the capital of France?",
+        "options": [
+          "Berlin",
+          "Madrid",
+          "Paris",
+          "Rome"
+        ],
+        "answer_index": 2,
+        "explanation": "Paris is the capital and largest city of France."
+      },
+      {
+        "id": "q0032",
+        "question": "Which planet is known as the Red Planet?",
+        "options": [
+          "Venus",
+          "Mars",
+          "Jupiter",
+          "Saturn"
+        ],
+        "answer_index": 1,
+        "explanation": "Mars appears red due to iron oxide on its surface."
+      },
+      {
+        "id": "q0033",
+        "question": "How many continents are there on Earth?",
+        "options": [
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "answer_index": 2,
+        "explanation": "There are seven continents."
+      },
+      {
+        "id": "q0034",
+        "question": "Which ocean is the largest?",
+        "options": [
+          "Atlantic",
+          "Indian",
+          "Arctic",
+          "Pacific"
+        ],
+        "answer_index": 3,
+        "explanation": "The Pacific Ocean is the largest by area."
+      },
+      {
+        "id": "q0035",
+        "question": "What is the currency of Japan?",
+        "options": [
+          "Won",
+          "Yuan",
+          "Yen",
+          "Ringgit"
+        ],
+        "answer_index": 2,
+        "explanation": "Japan's currency is the Yen."
+      },
+      {
+        "id": "q0036",
+        "question": "Who wrote the play 'Romeo and Juliet'?",
+        "options": [
+          "Charles Dickens",
+          "William Shakespeare",
+          "Mark Twain",
+          "Leo Tolstoy"
+        ],
+        "answer_index": 1,
+        "explanation": "Shakespeare wrote Romeo and Juliet."
+      },
+      {
+        "id": "q0037",
+        "question": "Which country is famous for the Eiffel Tower?",
+        "options": [
+          "Italy",
+          "France",
+          "Spain",
+          "Germany"
+        ],
+        "answer_index": 1,
+        "explanation": "The Eiffel Tower is located in Paris, France."
+      },
+      {
+        "id": "q0038",
+        "question": "What is the largest mammal in the world?",
+        "options": [
+          "Elephant",
+          "Blue Whale",
+          "Giraffe",
+          "Polar Bear"
+        ],
+        "answer_index": 1,
+        "explanation": "The blue whale is the largest known animal."
+      },
+      {
+        "id": "q0039",
+        "question": "How many days are there in a leap year?",
+        "options": [
+          "364",
+          "365",
+          "366",
+          "367"
+        ],
+        "answer_index": 2,
+        "explanation": "A leap year has 366 days."
+      },
+      {
+        "id": "q0040",
+        "question": "Which gas do humans need to breathe to survive?",
+        "options": [
+          "Carbon Dioxide",
+          "Nitrogen",
+          "Oxygen",
+          "Helium"
+        ],
+        "answer_index": 2,
+        "explanation": "Humans need oxygen for cellular respiration."
+      }
+    ],
+    "Medium": [
+      {
+        "id": "q0041",
+        "question": "Which country hosted the 2016 Summer Olympics?",
+        "options": [
+          "China",
+          "UK",
+          "Brazil",
+          "Russia"
+        ],
+        "answer_index": 2,
+        "explanation": "Rio de Janeiro, Brazil hosted the 2016 Summer Olympics."
+      },
+      {
+        "id": "q0042",
+        "question": "The Great Wall of China was primarily built to protect against?",
+        "options": [
+          "Floods",
+          "Invasions",
+          "Earthquakes",
+          "Wildlife"
+        ],
+        "answer_index": 1,
+        "explanation": "It was built to defend against invasions and raids."
+      },
+      {
+        "id": "q0043",
+        "question": "Who was the first person to walk on the Moon?",
+        "options": [
+          "Buzz Aldrin",
+          "Yuri Gagarin",
+          "Neil Armstrong",
+          "John Glenn"
+        ],
+        "answer_index": 2,
+        "explanation": "Neil Armstrong was the first person to walk on the Moon in 1969."
+      },
+      {
+        "id": "q0044",
+        "question": "Which country has the most natural lakes?",
+        "options": [
+          "USA",
+          "Russia",
+          "Canada",
+          "Finland"
+        ],
+        "answer_index": 2,
+        "explanation": "Canada has more lakes than any other country."
+      },
+      {
+        "id": "q0045",
+        "question": "The United Nations was founded in which year?",
+        "options": [
+          "1918",
+          "1945",
+          "1950",
+          "1962"
+        ],
+        "answer_index": 1,
+        "explanation": "The UN was founded in 1945 after World War II."
+      },
+      {
+        "id": "q0046",
+        "question": "Which language has the most native speakers worldwide?",
+        "options": [
+          "English",
+          "Hindi",
+          "Mandarin Chinese",
+          "Spanish"
+        ],
+        "answer_index": 2,
+        "explanation": "Mandarin Chinese has the largest number of native speakers."
+      },
+      {
+        "id": "q0047",
+        "question": "What is the smallest country in the world by area?",
+        "options": [
+          "Monaco",
+          "San Marino",
+          "Vatican City",
+          "Liechtenstein"
+        ],
+        "answer_index": 2,
+        "explanation": "Vatican City is the smallest country by area."
+      },
+      {
+        "id": "q0048",
+        "question": "Which river is the longest in the world?",
+        "options": [
+          "Amazon",
+          "Nile",
+          "Yangtze",
+          "Mississippi"
+        ],
+        "answer_index": 1,
+        "explanation": "The Nile is traditionally considered the longest river."
+      },
+      {
+        "id": "q0049",
+        "question": "The Statue of Liberty was a gift from which country?",
+        "options": [
+          "UK",
+          "Spain",
+          "France",
+          "Italy"
+        ],
+        "answer_index": 2,
+        "explanation": "France gifted the Statue of Liberty to the USA in 1886."
+      },
+      {
+        "id": "q0050",
+        "question": "Which of these countries is NOT in Europe?",
+        "options": [
+          "Portugal",
+          "Morocco",
+          "Norway",
+          "Greece"
+        ],
+        "answer_index": 1,
+        "explanation": "Morocco is located in North Africa."
+      }
+    ],
+    "Hard": [
+      {
+        "id": "q0051",
+        "question": "Which treaty ended World War I?",
+        "options": [
+          "Treaty of Paris",
+          "Treaty of Versailles",
+          "Treaty of Vienna",
+          "Treaty of Ghent"
+        ],
+        "answer_index": 1,
+        "explanation": "The Treaty of Versailles, signed in 1919, ended WWI."
+      },
+      {
+        "id": "q0052",
+        "question": "Who was the longest-serving Prime Minister of the United Kingdom?",
+        "options": [
+          "Winston Churchill",
+          "Margaret Thatcher",
+          "Robert Walpole",
+          "Tony Blair"
+        ],
+        "answer_index": 2,
+        "explanation": "Robert Walpole is considered the first and longest-serving PM, serving over 20 years."
+      },
+      {
+        "id": "q0053",
+        "question": "The Sahara Desert is located primarily in which continent?",
+        "options": [
+          "Asia",
+          "Africa",
+          "Australia",
+          "South America"
+        ],
+        "answer_index": 1,
+        "explanation": "The Sahara spans much of North Africa."
+      },
+      {
+        "id": "q0054",
+        "question": "Which empire was ruled by Genghis Khan?",
+        "options": [
+          "Ottoman Empire",
+          "Mongol Empire",
+          "Roman Empire",
+          "Persian Empire"
+        ],
+        "answer_index": 1,
+        "explanation": "Genghis Khan founded and ruled the Mongol Empire."
+      },
+      {
+        "id": "q0055",
+        "question": "What was the primary purpose of the Bretton Woods Conference (1944)?",
+        "options": [
+          "Establish the UN",
+          "Design a new international monetary system",
+          "End World War II",
+          "Create NATO"
+        ],
+        "answer_index": 1,
+        "explanation": "Bretton Woods established a new international monetary and financial order."
+      },
+      {
+        "id": "q0056",
+        "question": "Which ancient civilization built Machu Picchu?",
+        "options": [
+          "Aztec",
+          "Maya",
+          "Inca",
+          "Olmec"
+        ],
+        "answer_index": 2,
+        "explanation": "Machu Picchu was built by the Inca civilization."
+      },
+      {
+        "id": "q0057",
+        "question": "The 'Silk Road' primarily connected which two regions?",
+        "options": [
+          "Europe and Africa",
+          "China and the Mediterranean",
+          "India and Australia",
+          "North America and Asia"
+        ],
+        "answer_index": 1,
+        "explanation": "The Silk Road connected China to the Mediterranean world through Central Asia."
+      },
+      {
+        "id": "q0058",
+        "question": "Who proposed the theory of continental drift?",
+        "options": [
+          "Charles Darwin",
+          "Alfred Wegener",
+          "Isaac Newton",
+          "Nicolaus Copernicus"
+        ],
+        "answer_index": 1,
+        "explanation": "Alfred Wegener proposed continental drift in 1912."
+      },
+      {
+        "id": "q0059",
+        "question": "Which country was formerly known as Persia?",
+        "options": [
+          "Iraq",
+          "Iran",
+          "Turkey",
+          "Syria"
+        ],
+        "answer_index": 1,
+        "explanation": "Persia was renamed Iran in 1935."
+      },
+      {
+        "id": "q0060",
+        "question": "The Berlin Wall fell in which year?",
+        "options": [
+          "1985",
+          "1987",
+          "1989",
+          "1991"
+        ],
+        "answer_index": 2,
+        "explanation": "The Berlin Wall fell in November 1989."
+      }
+    ]
+  },
+  "Science": {
+    "Easy": [
+      {
+        "id": "q0061",
+        "question": "What is the chemical symbol for water?",
+        "options": [
+          "H2O",
+          "O2",
+          "CO2",
+          "HO"
+        ],
+        "answer_index": 0,
+        "explanation": "Water's chemical formula is H2O."
+      },
+      {
+        "id": "q0062",
+        "question": "How many bones are there in the adult human body?",
+        "options": [
+          "196",
+          "206",
+          "216",
+          "226"
+        ],
+        "answer_index": 1,
+        "explanation": "An adult human skeleton has 206 bones."
+      },
+      {
+        "id": "q0063",
+        "question": "What force pulls objects toward the Earth?",
+        "options": [
+          "Magnetism",
+          "Friction",
+          "Gravity",
+          "Tension"
+        ],
+        "answer_index": 2,
+        "explanation": "Gravity pulls objects toward the Earth's center."
+      },
+      {
+        "id": "q0064",
+        "question": "Which gas do plants absorb from the atmosphere for photosynthesis?",
+        "options": [
+          "Oxygen",
+          "Nitrogen",
+          "Carbon Dioxide",
+          "Hydrogen"
+        ],
+        "answer_index": 2,
+        "explanation": "Plants absorb CO2 for photosynthesis."
+      },
+      {
+        "id": "q0065",
+        "question": "What is the boiling point of water at sea level in Celsius?",
+        "options": [
+          "90",
+          "100",
+          "110",
+          "120"
+        ],
+        "answer_index": 1,
+        "explanation": "Water boils at 100°C at sea level."
+      },
+      {
+        "id": "q0066",
+        "question": "Which organ pumps blood throughout the human body?",
+        "options": [
+          "Lungs",
+          "Liver",
+          "Heart",
+          "Kidney"
+        ],
+        "answer_index": 2,
+        "explanation": "The heart pumps blood through the circulatory system."
+      },
+      {
+        "id": "q0067",
+        "question": "What is the closest star to Earth?",
+        "options": [
+          "Proxima Centauri",
+          "Sirius",
+          "The Sun",
+          "Betelgeuse"
+        ],
+        "answer_index": 2,
+        "explanation": "The Sun is the closest star to Earth."
+      },
+      {
+        "id": "q0068",
+        "question": "Which part of the plant conducts photosynthesis?",
+        "options": [
+          "Root",
+          "Stem",
+          "Leaf",
+          "Flower"
+        ],
+        "answer_index": 2,
+        "explanation": "Leaves contain chlorophyll and conduct most photosynthesis."
+      },
+      {
+        "id": "q0069",
+        "question": "What is the freezing point of water in Celsius?",
+        "options": [
+          "-10",
+          "0",
+          "10",
+          "32"
+        ],
+        "answer_index": 1,
+        "explanation": "Water freezes at 0°C."
+      },
+      {
+        "id": "q0070",
+        "question": "Which of these is a renewable energy source?",
+        "options": [
+          "Coal",
+          "Natural Gas",
+          "Solar",
+          "Petroleum"
+        ],
+        "answer_index": 2,
+        "explanation": "Solar energy is renewable, unlike fossil fuels."
+      }
+    ],
+    "Medium": [
+      {
+        "id": "q0071",
+        "question": "What is the powerhouse of the cell?",
+        "options": [
+          "Nucleus",
+          "Ribosome",
+          "Mitochondria",
+          "Golgi Body"
+        ],
+        "answer_index": 2,
+        "explanation": "Mitochondria generate ATP, the cell's energy currency."
+      },
+      {
+        "id": "q0072",
+        "question": "Which law states that force equals mass times acceleration?",
+        "options": [
+          "Newton's First Law",
+          "Newton's Second Law",
+          "Newton's Third Law",
+          "Law of Conservation of Energy"
+        ],
+        "answer_index": 1,
+        "explanation": "F = ma is Newton's Second Law of Motion."
+      },
+      {
+        "id": "q0073",
+        "question": "What is the atomic number of Carbon?",
+        "options": [
+          "4",
+          "6",
+          "8",
+          "12"
+        ],
+        "answer_index": 1,
+        "explanation": "Carbon has 6 protons, giving it atomic number 6."
+      },
+      {
+        "id": "q0074",
+        "question": "Which blood type is known as the universal donor?",
+        "options": [
+          "A",
+          "B",
+          "AB",
+          "O negative"
+        ],
+        "answer_index": 3,
+        "explanation": "O negative blood can be donated to any blood type."
+      },
+      {
+        "id": "q0075",
+        "question": "What is the process by which plants lose water vapor called?",
+        "options": [
+          "Respiration",
+          "Transpiration",
+          "Photosynthesis",
+          "Osmosis"
+        ],
+        "answer_index": 1,
+        "explanation": "Transpiration is water loss through plant leaves."
+      },
+      {
+        "id": "q0076",
+        "question": "Which element has the chemical symbol 'Na'?",
+        "options": [
+          "Nitrogen",
+          "Neon",
+          "Sodium",
+          "Nickel"
+        ],
+        "answer_index": 2,
+        "explanation": "Na stands for Sodium, from the Latin 'Natrium'."
+      },
+      {
+        "id": "q0077",
+        "question": "What type of bond involves sharing of electron pairs?",
+        "options": [
+          "Ionic bond",
+          "Covalent bond",
+          "Metallic bond",
+          "Hydrogen bond"
+        ],
+        "answer_index": 1,
+        "explanation": "Covalent bonds involve sharing electron pairs between atoms."
+      },
+      {
+        "id": "q0078",
+        "question": "Which planet has the most moons in our solar system?",
+        "options": [
+          "Jupiter",
+          "Saturn",
+          "Uranus",
+          "Neptune"
+        ],
+        "answer_index": 1,
+        "explanation": "As of recent counts, Saturn has the most confirmed moons."
+      },
+      {
+        "id": "q0079",
+        "question": "What does DNA stand for?",
+        "options": [
+          "Deoxyribonucleic Acid",
+          "Dual Nuclear Acid",
+          "Dinitrogen Acid",
+          "Deoxyribose Nitrogen Acid"
+        ],
+        "answer_index": 0,
+        "explanation": "DNA stands for Deoxyribonucleic Acid."
+      },
+      {
+        "id": "q0080",
+        "question": "Which scientist proposed the theory of general relativity?",
+        "options": [
+          "Isaac Newton",
+          "Albert Einstein",
+          "Niels Bohr",
+          "Max Planck"
+        ],
+        "answer_index": 1,
+        "explanation": "Albert Einstein developed the theory of general relativity."
+      }
+    ],
+    "Hard": [
+      {
+        "id": "q0081",
+        "question": "What is the Heisenberg Uncertainty Principle about?",
+        "options": [
+          "Speed of light limits",
+          "Simultaneous precision of position and momentum",
+          "Energy conservation",
+          "Gravitational waves"
+        ],
+        "answer_index": 1,
+        "explanation": "It states you cannot simultaneously know a particle's exact position and momentum."
+      },
+      {
+        "id": "q0082",
+        "question": "Which particle is responsible for giving other particles mass, per the Standard Model?",
+        "options": [
+          "Photon",
+          "Higgs Boson",
+          "Electron",
+          "Neutrino"
+        ],
+        "answer_index": 1,
+        "explanation": "The Higgs boson is associated with the mechanism that gives particles mass."
+      },
+      {
+        "id": "q0083",
+        "question": "What is the primary function of telomeres?",
+        "options": [
+          "Store genetic code for proteins",
+          "Protect chromosome ends from degradation",
+          "Produce ATP",
+          "Transport oxygen"
+        ],
+        "answer_index": 1,
+        "explanation": "Telomeres protect the ends of chromosomes during cell division."
+      },
+      {
+        "id": "q0084",
+        "question": "Which type of chemical reaction absorbs heat from surroundings?",
+        "options": [
+          "Exothermic",
+          "Endothermic",
+          "Combustion",
+          "Neutralization"
+        ],
+        "answer_index": 1,
+        "explanation": "Endothermic reactions absorb heat energy."
+      },
+      {
+        "id": "q0085",
+        "question": "What does the Doppler effect describe?",
+        "options": [
+          "Change in wave frequency due to relative motion",
+          "Refraction of light",
+          "Radioactive decay rate",
+          "Gravitational lensing"
+        ],
+        "answer_index": 0,
+        "explanation": "The Doppler effect is the change in frequency of a wave for an observer moving relative to the source."
+      },
+      {
+        "id": "q0086",
+        "question": "Which enzyme unwinds the DNA double helix during replication?",
+        "options": [
+          "Polymerase",
+          "Helicase",
+          "Ligase",
+          "Primase"
+        ],
+        "answer_index": 1,
+        "explanation": "Helicase unwinds the double helix by breaking hydrogen bonds."
+      },
+      {
+        "id": "q0087",
+        "question": "What is the second law of thermodynamics primarily concerned with?",
+        "options": [
+          "Conservation of mass",
+          "Entropy always increasing in an isolated system",
+          "Conservation of momentum",
+          "Speed of chemical reactions"
+        ],
+        "answer_index": 1,
+        "explanation": "It states that entropy of an isolated system tends to increase over time."
+      },
+      {
+        "id": "q0088",
+        "question": "Which subatomic particle has no electric charge?",
+        "options": [
+          "Proton",
+          "Electron",
+          "Neutron",
+          "Positron"
+        ],
+        "answer_index": 2,
+        "explanation": "Neutrons are electrically neutral."
+      },
+      {
+        "id": "q0089",
+        "question": "What is the term for a substance that speeds up a reaction without being consumed?",
+        "options": [
+          "Reactant",
+          "Catalyst",
+          "Solvent",
+          "Inhibitor"
+        ],
+        "answer_index": 1,
+        "explanation": "A catalyst increases reaction rate without being used up."
+      },
+      {
+        "id": "q0090",
+        "question": "Which phenomenon explains why the sky appears blue?",
+        "options": [
+          "Reflection",
+          "Rayleigh scattering",
+          "Diffraction",
+          "Total internal reflection"
+        ],
+        "answer_index": 1,
+        "explanation": "Rayleigh scattering causes shorter blue wavelengths to scatter more in the atmosphere."
+      }
+    ]
+  },
+  "Aptitude": {
+    "Easy": [
+      {
+        "id": "q0091",
+        "question": "What is 15 + 27?",
+        "options": [
+          "40",
+          "42",
+          "41",
+          "43"
+        ],
+        "answer_index": 1,
+        "explanation": "15 + 27 = 42."
+      },
+      {
+        "id": "q0092",
+        "question": "If a dozen eggs cost $3, how much does one egg cost?",
+        "options": [
+          "$0.20",
+          "$0.25",
+          "$0.30",
+          "$0.35"
+        ],
+        "answer_index": 1,
+        "explanation": "$3 / 12 = $0.25 per egg."
+      },
+      {
+        "id": "q0093",
+        "question": "What comes next in the sequence: 2, 4, 6, 8, ?",
+        "options": [
+          "9",
+          "10",
+          "11",
+          "12"
+        ],
+        "answer_index": 1,
+        "explanation": "The sequence increases by 2 each time."
+      },
+      {
+        "id": "q0094",
+        "question": "What is 9 x 8?",
+        "options": [
+          "63",
+          "72",
+          "81",
+          "64"
+        ],
+        "answer_index": 1,
+        "explanation": "9 multiplied by 8 equals 72."
+      },
+      {
+        "id": "q0095",
+        "question": "If today is Monday, what day will it be after 3 days?",
+        "options": [
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday"
+        ],
+        "answer_index": 1,
+        "explanation": "Monday + 3 days = Thursday."
+      },
+      {
+        "id": "q0096",
+        "question": "What is half of 100?",
+        "options": [
+          "25",
+          "40",
+          "50",
+          "60"
+        ],
+        "answer_index": 2,
+        "explanation": "Half of 100 is 50."
+      },
+      {
+        "id": "q0097",
+        "question": "Which number is a prime number?",
+        "options": [
+          "4",
+          "6",
+          "9",
+          "7"
+        ],
+        "answer_index": 3,
+        "explanation": "7 is only divisible by 1 and itself, making it prime."
+      },
+      {
+        "id": "q0098",
+        "question": "What is 100 - 37?",
+        "options": [
+          "63",
+          "67",
+          "73",
+          "53"
+        ],
+        "answer_index": 0,
+        "explanation": "100 - 37 = 63."
+      },
+      {
+        "id": "q0099",
+        "question": "A train travels 60 km in 1 hour. How far in 3 hours at the same speed?",
+        "options": [
+          "120 km",
+          "150 km",
+          "180 km",
+          "200 km"
+        ],
+        "answer_index": 2,
+        "explanation": "60 km/h x 3 hours = 180 km."
+      },
+      {
+        "id": "q0100",
+        "question": "What is 12 squared?",
+        "options": [
+          "124",
+          "144",
+          "132",
+          "164"
+        ],
+        "answer_index": 1,
+        "explanation": "12 x 12 = 144."
+      }
+    ],
+    "Medium": [
+      {
+        "id": "q0101",
+        "question": "A shopkeeper sells an item for $120 after a 20% discount. What was the original price?",
+        "options": [
+          "$140",
+          "$144",
+          "$150",
+          "$160"
+        ],
+        "answer_index": 2,
+        "explanation": "120 / 0.8 = 150."
+      },
+      {
+        "id": "q0102",
+        "question": "If x + 5 = 12, what is the value of 2x?",
+        "options": [
+          "7",
+          "10",
+          "14",
+          "17"
+        ],
+        "answer_index": 2,
+        "explanation": "x = 7, so 2x = 14."
+      },
+      {
+        "id": "q0103",
+        "question": "What is the average of 10, 20, 30, and 40?",
+        "options": [
+          "20",
+          "25",
+          "30",
+          "35"
+        ],
+        "answer_index": 1,
+        "explanation": "(10+20+30+40)/4 = 25."
+      },
+      {
+        "id": "q0104",
+        "question": "A car covers 150 km in 3 hours. What is its average speed?",
+        "options": [
+          "40 km/h",
+          "45 km/h",
+          "50 km/h",
+          "55 km/h"
+        ],
+        "answer_index": 2,
+        "explanation": "150 / 3 = 50 km/h."
+      },
+      {
+        "id": "q0105",
+        "question": "If 5 workers can build a wall in 10 days, how many days for 10 workers (same rate)?",
+        "options": [
+          "3 days",
+          "5 days",
+          "10 days",
+          "20 days"
+        ],
+        "answer_index": 1,
+        "explanation": "Double the workers halves the time: 10/2 = 5 days."
+      },
+      {
+        "id": "q0106",
+        "question": "What is 3/4 expressed as a percentage?",
+        "options": [
+          "70%",
+          "75%",
+          "80%",
+          "85%"
+        ],
+        "answer_index": 1,
+        "explanation": "3/4 = 0.75 = 75%."
+      },
+      {
+        "id": "q0107",
+        "question": "Find the missing number: 3, 6, 12, 24, ?",
+        "options": [
+          "36",
+          "40",
+          "48",
+          "30"
+        ],
+        "answer_index": 2,
+        "explanation": "Each term doubles the previous one: 24 x 2 = 48."
+      },
+      {
+        "id": "q0108",
+        "question": "A rectangle has length 8 cm and width 5 cm. What is its area?",
+        "options": [
+          "13 cm²",
+          "26 cm²",
+          "40 cm²",
+          "45 cm²"
+        ],
+        "answer_index": 2,
+        "explanation": "Area = length x width = 8 x 5 = 40 cm²."
+      },
+      {
+        "id": "q0109",
+        "question": "If the ratio of boys to girls is 3:2 and there are 15 boys, how many girls are there?",
+        "options": [
+          "8",
+          "10",
+          "12",
+          "14"
+        ],
+        "answer_index": 1,
+        "explanation": "3:2 ratio with 15 boys means each unit = 5, so girls = 2 x 5 = 10."
+      },
+      {
+        "id": "q0110",
+        "question": "What number should replace the question mark: 7, 14, 21, ?, 35",
+        "options": [
+          "24",
+          "26",
+          "28",
+          "30"
+        ],
+        "answer_index": 2,
+        "explanation": "The sequence increases by 7 each time: 21 + 7 = 28."
+      }
+    ],
+    "Hard": [
+      {
+        "id": "q0111",
+        "question": "A sum of money doubles itself in 8 years at simple interest. What is the rate of interest per annum?",
+        "options": [
+          "10%",
+          "12.5%",
+          "15%",
+          "20%"
+        ],
+        "answer_index": 1,
+        "explanation": "Simple interest doubling in 8 years implies rate = 100/8 = 12.5%."
+      },
+      {
+        "id": "q0112",
+        "question": "Two pipes can fill a tank in 6 and 8 hours respectively. How long to fill together?",
+        "options": [
+          "3 hours",
+          "3.43 hours",
+          "4 hours",
+          "4.5 hours"
+        ],
+        "answer_index": 1,
+        "explanation": "Combined rate = 1/6 + 1/8 = 7/24, so time = 24/7 ≈ 3.43 hours."
+      },
+      {
+        "id": "q0113",
+        "question": "A man's age is 3 times his son's age. After 12 years, he will be twice as old. Find the son's current age.",
+        "options": [
+          "10",
+          "12",
+          "14",
+          "16"
+        ],
+        "answer_index": 1,
+        "explanation": "Let son = x, man = 3x. 3x+12 = 2(x+12) gives x = 12."
+      },
+      {
+        "id": "q0114",
+        "question": "If the probability of an event is 0.35, what is the probability it does NOT occur?",
+        "options": [
+          "0.35",
+          "0.55",
+          "0.65",
+          "0.75"
+        ],
+        "answer_index": 2,
+        "explanation": "P(not A) = 1 - P(A) = 1 - 0.35 = 0.65."
+      },
+      {
+        "id": "q0115",
+        "question": "A train 100 m long crosses a pole in 10 seconds. What is its speed in km/h?",
+        "options": [
+          "18 km/h",
+          "36 km/h",
+          "45 km/h",
+          "60 km/h"
+        ],
+        "answer_index": 1,
+        "explanation": "Speed = 100m/10s = 10 m/s = 36 km/h."
+      },
+      {
+        "id": "q0116",
+        "question": "The compound interest on $2000 for 2 years at 10% per annum is:",
+        "options": [
+          "$400",
+          "$410",
+          "$420",
+          "$440"
+        ],
+        "answer_index": 2,
+        "explanation": "CI = 2000(1.1^2 - 1) = 2000(0.21) = $420."
+      },
+      {
+        "id": "q0117",
+        "question": "If 20% of a number is 50, what is 50% of that number?",
+        "options": [
+          "100",
+          "125",
+          "150",
+          "175"
+        ],
+        "answer_index": 1,
+        "explanation": "The number is 250 (50/0.2), so 50% of it is 125."
+      },
+      {
+        "id": "q0118",
+        "question": "A bag contains 4 red and 6 blue balls. What is the probability of picking a red ball?",
+        "options": [
+          "0.2",
+          "0.4",
+          "0.5",
+          "0.6"
+        ],
+        "answer_index": 1,
+        "explanation": "P(red) = 4/10 = 0.4."
+      },
+      {
+        "id": "q0119",
+        "question": "Find the next term: 1, 4, 9, 16, 25, ?",
+        "options": [
+          "30",
+          "36",
+          "42",
+          "49"
+        ],
+        "answer_index": 1,
+        "explanation": "These are perfect squares: 6² = 36."
+      },
+      {
+        "id": "q0120",
+        "question": "A shop offers successive discounts of 10% and 20%. What is the effective discount?",
+        "options": [
+          "26%",
+          "28%",
+          "30%",
+          "32%"
+        ],
+        "answer_index": 1,
+        "explanation": "1 - (0.9 x 0.8) = 1 - 0.72 = 0.28, i.e. 28% effective discount."
+      }
+    ]
+  }
+}
